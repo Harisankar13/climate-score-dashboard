@@ -1,0 +1,9 @@
+services:
+  climate-dashboard:
+    build: .
+    container_name: climate-score-dashboard
+    ports:
+      - "8000:8000"
+    environment:
+      DATA_MODE: "real"   # change to "real" when needed
+      PORT: "8000"

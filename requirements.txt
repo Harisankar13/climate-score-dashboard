@@ -1,0 +1,8 @@
+pandas
+openpyxl
+rapidfuzz
+yfinance
+numpy
+scikit-learn
+scipy
+joblib

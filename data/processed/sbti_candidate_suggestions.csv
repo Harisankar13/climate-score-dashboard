@@ -1,0 +1,321 @@
+company_f100,candidate_rank,candidate_score,sbti_company_candidate
+ExxonMobil,1,60.0,OPmobility
+ExxonMobil,2,58.8235294117647,Exomind
+ExxonMobil,3,55.55555555555556,EVOMOTIV
+ExxonMobil,4,55.55555555555556,Rentokil
+ExxonMobil,5,54.54545454545455,"Mobileum, Inc"
+ExxonMobil,6,52.63157894736842,Axionable
+ExxonMobil,7,52.63157894736842,Embio Ltd
+ExxonMobil,8,50.0,MyMobility
+ExxonMobil,9,50.0,Noblis
+ExxonMobil,10,50.0,onsemi
+Berkshire Hathaway,1,51.61290322580645,Sunway Berhad
+Berkshire Hathaway,2,51.42857142857143,Emerse Health Ltd.
+Berkshire Hathaway,3,51.42857142857143,Berschneider GmbH
+Berkshire Hathaway,4,51.282051282051285,Sarawak Energy Berhad
+Berkshire Hathaway,5,50.0,Sabey Data Centers
+Berkshire Hathaway,6,50.0,Walk the extra Mile BV
+Berkshire Hathaway,7,50.0,EMS Healthcare
+Berkshire Hathaway,8,48.888888888888886,Pathways Public Health GmbH
+Berkshire Hathaway,9,48.648648648648646,Bridge Data Centres
+Berkshire Hathaway,10,48.275862068965516,Bright Data
+Costco Wholesale,1,72.0,Shropshire Wholesale Meat Company Ltd.
+Costco Wholesale,2,60.60606060606061,Seattle Chocolate
+Costco Wholesale,3,58.8235294117647,Oriflame Cosmetics
+Costco Wholesale,4,58.064516129032256,Coca-Cola FEMSA
+Costco Wholesale,5,57.142857142857146,"HEIWA CASKET.CO.,LTD."
+Costco Wholesale,6,56.25,"Eco Style Co., Ltd."
+Costco Wholesale,7,56.25,"Oumilease Co.,Ltd."
+Costco Wholesale,8,56.25,Costello Medical
+Costco Wholesale,9,56.0,COOKHOUSE
+Costco Wholesale,10,55.55555555555556,Headland Consultancy
+Marathon Petroleum,1,58.064516129032256,Ariston Group
+Marathon Petroleum,2,57.89473684210526,Pegatron Corporation
+Marathon Petroleum,3,56.41025641025641,SOLVENTUM CORPORATION
+Marathon Petroleum,4,56.25,Marc O' Polo SE
+Marathon Petroleum,5,55.55555555555556,Terumo Corporation
+Marathon Petroleum,6,54.054054054054056,Sercomm Corporation
+Marathon Petroleum,7,54.054054054054056,Promega Corporation
+Marathon Petroleum,8,53.333333333333336,Barona Group
+Marathon Petroleum,9,52.94117647058823,The Carbon Trust
+Marathon Petroleum,10,52.94117647058823,Actona Group A/S
+Valero Energy,1,75.0,ZEN Energy
+Valero Energy,2,73.33333333333333,Eversource Energy
+Valero Energy,3,72.0,Pivot Energy
+Valero Energy,4,71.42857142857143,Advanced Energy
+Valero Energy,5,70.58823529411765,Bryt Energy
+Valero Energy,6,70.58823529411765,Good Energy
+Valero Energy,7,70.58823529411765,Energy Cool
+Valero Energy,8,70.58823529411765,NHOA Energy
+Valero Energy,9,69.23076923076923,Tricon Energy
+Valero Energy,10,69.23076923076923,Zenobe Energy
+Centene,1,62.5,Accenture
+Centene,2,62.5,CVENT Inc.
+Centene,3,62.5,Sensience
+Centene,4,62.5,CG Jensen
+Centene,5,62.5,Eterne AB
+Centene,6,62.5,Copentown
+Centene,7,61.53846153846154,CIeNET
+Centene,8,60.0,Argent Energy
+Centene,9,58.8235294117647,Greenstone+
+Centene,10,58.8235294117647,"Contec, Inc."
+JPMorgan Chase,1,64.0,Jordanes AS
+JPMorgan Chase,2,60.869565217391305,Jotron AS
+JPMorgan Chase,3,56.25,CHIMEI CORPORATION
+JPMorgan Chase,4,56.25,CHUEKI CORPORATION
+JPMorgan Chase,5,56.25,Acalie corporation
+JPMorgan Chase,6,56.0,chapmanbdsp
+JPMorgan Chase,7,55.172413793103445,Moran Logistics
+JPMorgan Chase,8,54.54545454545455,Cambrex Corporation
+JPMorgan Chase,9,54.54545454545455,Spoon AS
+JPMorgan Chase,10,53.84615384615385,Planet-A-mor
+Walgreens Boots Alliance,1,69.56521739130434,A-Star Alliance
+Walgreens Boots Alliance,2,57.142857142857146,Alamance Foods Inc.
+Walgreens Boots Alliance,3,55.55555555555556,American Greetings Corporation
+Walgreens Boots Alliance,4,55.55555555555556,"Loftware, Inc."
+Walgreens Boots Alliance,5,54.054054054054056,RGREEN INVEST
+Walgreens Boots Alliance,6,53.57142857142857,Allianz Investment Management SE
+Walgreens Boots Alliance,7,53.06122448979592,Renaissance Services SAOG
+Walgreens Boots Alliance,8,52.63157894736842,Falengreen A/S
+Walgreens Boots Alliance,9,52.38095238095238,Unity Software Inc
+Walgreens Boots Alliance,10,52.38095238095238,"Drake Software, LLC"
+Phillips 66,1,53.333333333333336,PLPS
+Phillips 66,2,52.63157894736842,Mills AS
+Phillips 66,3,52.17391304347826,Williams Lea
+Phillips 66,4,50.0,Jay Jay Mills
+Phillips 66,5,50.0,INTELLIAS
+Phillips 66,6,48.275862068965516,Hill & Smith PLC
+Phillips 66,7,48.0,Amplifon S.p.A.
+Phillips 66,8,48.0,SPS Holding AG
+Phillips 66,9,48.0,MARCHIOL S.P.A.
+Phillips 66,10,47.61904761904762,Pilgrim AS
+AT&T,1,100.0,AT&T Inc.
+AT&T,2,85.71428571428571,AT & S (Austria Technologie und Systemtechnik AG)
+AT&T,3,85.71428571428571,AT&F GLOBAL
+AT&T,4,80.0,C&A
+AT&T,5,76.92307692307692,H&T Presspart
+AT&T,6,76.92307692307692,L&T Technology Services Limited (LTTS)
+AT&T,7,76.92307692307692,Macpherson & Colburn Ltd T/A Westbourne motors
+AT&T,8,76.92307692307692,CI&T Software
+AT&T,9,76.92307692307692,T&R Chemicals
+AT&T,10,76.92307692307692,CJCH Limited T/A CJCH Legal & Compliance Services
+UPS,1,66.66666666666666,GUS
+UPS,2,60.0,LumApps
+UPS,3,57.142857142857146,Bupa
+UPS,4,57.142857142857146,SUSE
+UPS,5,57.142857142857146,EPSA
+UPS,6,57.142857142857146,PLPS
+UPS,7,57.142857142857146,Uisa
+UPS,8,57.142857142857146,Jump
+UPS,9,54.54545454545455,LG Uplus
+UPS,10,50.0,Dexus
+Energy Transfer,1,75.0,ZEN Energy
+Energy Transfer,2,71.42857142857143,Tricon Energy
+Energy Transfer,3,70.58823529411765,Bryt Energy
+Energy Transfer,4,70.58823529411765,Good Energy
+Energy Transfer,5,70.58823529411765,Energy Cool
+Energy Transfer,6,70.58823529411765,NHOA Energy
+Energy Transfer,7,66.66666666666666,Meridian Energy
+Energy Transfer,8,66.66666666666666,Pivot Energy
+Energy Transfer,9,66.66666666666666,Advanced Energy
+Energy Transfer,10,64.51612903225806,Optimised Energy
+Wells Fargo,1,69.56521739130434,Wells & Co.
+Wells Fargo,2,63.63636363636363,Bates Wells
+Wells Fargo,3,63.1578947368421,Rockwell
+Wells Fargo,4,60.869565217391305,Wellspect AB
+Wells Fargo,5,60.0,Ellab A/S
+Wells Fargo,6,60.0,Chartwell
+Wells Fargo,7,58.8235294117647,EWE AG
+Wells Fargo,8,58.8235294117647,RWE AG
+Wells Fargo,9,58.8235294117647,Farmel
+Wells Fargo,10,58.8235294117647,WSW AG
+RTX,1,66.66666666666666,Orthex
+RTX,2,60.0,ARTEREX
+RTX,3,57.142857142857146,RATP
+RTX,4,57.142857142857146,RELX
+RTX,5,57.142857142857146,Etex
+RTX,6,54.54545454545455,Veritext
+RTX,7,50.0,Erith
+RTX,8,50.0,Hertz
+RTX,9,50.0,Ontex
+RTX,10,50.0,Ørsted
+General Electric,1,73.33333333333333,Airam Electric
+General Electric,2,71.42857142857143,OE Electrics
+General Electric,3,70.96774193548387,Elma Electronic
+General Electric,4,70.58823529411765,Schneider Electric
+General Electric,5,68.57142857142857,Emerson Electric Co.
+General Electric,6,68.29268292682927,Universal Electronics Inc.
+General Electric,7,66.66666666666666,"Chuko Electric Co., Ltd."
+General Electric,8,66.66666666666666,ELSEWEDY ELECTRIC
+General Electric,9,66.66666666666666,"FUJI ELECTRIC CO., LTD."
+General Electric,10,66.66666666666666,"Furukawa Electric Co., Ltd."
+Intel,1,76.92307692307692,Intelcia
+Intel,2,72.72727272727272,Findel
+Intel,3,72.72727272727272,Vinted
+Intel,4,72.72727272727272,Intech
+Intel,5,71.42857142857143,Tesla Inc.
+Intel,6,71.42857142857143,INTELLIAS
+Intel,7,66.66666666666666,Inditex
+Intel,8,66.66666666666666,LG Innotek
+Intel,9,66.66666666666666,INFOTEL SA
+Intel,10,66.66666666666666,Intensa
+Caterpillar,1,66.66666666666666,CARMILA
+Caterpillar,2,60.0,CellCarta
+Caterpillar,3,60.0,LA FABRIL
+Caterpillar,4,60.0,Chartwell
+Caterpillar,5,58.8235294117647,Axtria
+Caterpillar,6,58.8235294117647,Natera
+Caterpillar,7,58.8235294117647,SCARPA
+Caterpillar,8,58.333333333333336,Thermoplan AG
+Caterpillar,9,58.333333333333336,Asteria Group
+Caterpillar,10,57.142857142857146,CapitaLand
+Lockheed Martin,1,63.63636363636363,D-Marin
+Lockheed Martin,2,58.333333333333336,"Block, Inc."
+Lockheed Martin,3,58.064516129032256,MATSEN CHEMIE AG
+Lockheed Martin,4,57.142857142857146,Aston Martin Lagonda Global Holdings PLC
+Lockheed Martin,5,57.142857142857146,Martin & Servera-gruppen
+Lockheed Martin,6,57.142857142857146,"The Martin-Brower Company, L.L.C."
+Lockheed Martin,7,57.142857142857146,O.R.I. MARTIN S.P.A.
+Lockheed Martin,8,57.142857142857146,"Martin Marietta Materials, Inc."
+Lockheed Martin,9,57.142857142857146,Aston Martin Formula One Team
+Lockheed Martin,10,56.25,Iochpe-Maxion S.A.
+Goldman Sachs,1,66.66666666666666,Goodmans
+Goldman Sachs,2,61.53846153846154,Schou Company
+Goldman Sachs,3,60.869565217391305,Dolmen Spa
+Goldman Sachs,4,59.25925925925926,SPS Holding AG
+Goldman Sachs,5,59.25925925925926,"TANACHO CO.,LTD."
+Goldman Sachs,6,58.333333333333336,Givaudan SA
+Goldman Sachs,7,58.333333333333336,Clarins SAS
+Goldman Sachs,8,58.333333333333336,Goldwin Inc.
+Goldman Sachs,9,57.142857142857146,COLAS SA
+Goldman Sachs,10,57.142857142857146,Manni Group SpA
+Morgan Stanley,1,66.66666666666666,Stanley Black & Decker
+Morgan Stanley,2,66.66666666666666,Stanley Capital Partners
+Morgan Stanley,3,62.5,Stonyfield Organic
+Morgan Stanley,4,60.0,Morgan Advanced Materials plc
+Morgan Stanley,5,60.0,Morgan Sindall Group plc
+Morgan Stanley,6,60.0,Morgan Spencer Limited
+Morgan Stanley,7,60.0,"Morgan, Lewis & Bockius LLP"
+Morgan Stanley,8,59.25925925925926,Soane Britain
+Morgan Stanley,9,58.333333333333336,Humanscale
+Morgan Stanley,10,56.25,SANDEN CORPORATION
+TJX Companies,1,81.81818181818181,"Interpublic Group of Companies, Inc."
+TJX Companies,2,81.81818181818181,"Albertsons Companies, Inc"
+TJX Companies,3,81.81818181818181,Carlisle Companies Incorporated
+TJX Companies,4,81.81818181818181,Loblaw Companies Limited
+TJX Companies,5,81.81818181818181,Lockton Companies LLP
+TJX Companies,6,81.81818181818181,"Lowe's Companies, Inc."
+TJX Companies,7,81.81818181818181,The Estée Lauder Companies
+TJX Companies,8,81.81818181818181,E Source Companies LLC
+TJX Companies,9,81.81818181818181,"GBA Companies, Inc"
+TJX Companies,10,81.81818181818181,AIS Group Companies Limited
+Aflac,1,66.66666666666666,GALAICA
+Aflac,2,61.53846153846154,Artefact
+Aflac,3,61.53846153846154,valantic
+Aflac,4,60.0,Akila
+Aflac,5,60.0,Paack
+Aflac,6,60.0,Atlan
+Aflac,7,57.142857142857146,"CAGLA, Inc."
+Aflac,8,57.142857142857146,Falck A/S
+Aflac,9,54.54545454545455,Akplas
+Aflac,10,54.54545454545455,Arauco
+Exelon,1,72.72727272727272,Rexel
+Exelon,2,72.72727272727272,TEXEN
+Exelon,3,66.66666666666666,Belron
+Exelon,4,66.66666666666666,EXPLEO
+Exelon,5,61.53846153846154,Celonis
+Exelon,6,61.53846153846154,Edelman
+Exelon,7,61.53846153846154,EXCELYA
+Exelon,8,61.53846153846154,EXOSENS
+Exelon,9,61.53846153846154,Exomind
+Exelon,10,61.53846153846154,ENERCON
+Allstate,1,70.58823529411765,Alltrista
+Allstate,2,66.66666666666666,STATERA
+Allstate,3,62.5,Vistatec
+Allstate,4,62.5,Allhouse
+Allstate,5,61.53846153846154,Align Strategy LTD
+Allstate,6,60.869565217391305,STARTEAM GLOBAL
+Allstate,7,60.0,Astatine Ltd
+Allstate,8,58.8235294117647,SILOSTRAT
+Allstate,9,58.8235294117647,Alliander
+Allstate,10,57.142857142857146,Allens
+Northrop Grumman,1,64.28571428571428,Catman North
+Northrop Grumman,2,62.06896551724138,Grolman Group
+Northrop Grumman,3,58.064516129032256,Gransolar Group
+Northrop Grumman,4,57.142857142857146,Gammon Group
+Northrop Grumman,5,57.142857142857146,Thon Gruppen
+Northrop Grumman,6,55.172413793103445,Goodman Group
+Northrop Grumman,7,55.172413793103445,Manitou Group
+Northrop Grumman,8,55.172413793103445,"Nordstrom, Inc."
+Northrop Grumman,9,55.172413793103445,Neolith Group
+Northrop Grumman,10,55.172413793103445,Octopus Group
+Progressive,1,53.84615384615385,Dr. Sasse Gruppe
+Progressive,2,52.63157894736842,PRODWARE
+Progressive,3,52.63157894736842,Borgrise
+Progressive,4,52.63157894736842,Portwest
+Progressive,5,52.17391304347826,Sia Partners
+Progressive,6,52.17391304347826,Greenvale AP
+Progressive,7,51.851851851851855,Projective Group
+Progressive,8,51.42857142857143,Swire Properties Limited
+Progressive,9,50.0,"Guess?, Inc."
+Progressive,10,50.0,HelloFresh SE
+Travelers Companies,1,69.76744186046511,"Albertsons Companies, Inc"
+Travelers Companies,2,69.23076923076923,"GBA Companies, Inc"
+Travelers Companies,3,66.66666666666666,"Lowe's Companies, Inc."
+Travelers Companies,4,64.28571428571428,"Interpublic Group of Companies, Inc."
+Travelers Companies,5,64.28571428571428,Carlisle Companies Incorporated
+Travelers Companies,6,64.28571428571428,Loblaw Companies Limited
+Travelers Companies,7,64.28571428571428,Lockton Companies LLP
+Travelers Companies,8,64.28571428571428,The Estée Lauder Companies
+Travelers Companies,9,64.28571428571428,E Source Companies LLC
+Travelers Companies,10,64.28571428571428,AIS Group Companies Limited
+Oracle,1,71.42857142857143,Storable
+Oracle,2,66.66666666666666,Grayce
+Oracle,3,66.66666666666666,Orange
+Oracle,4,66.66666666666666,Trace3
+Oracle,5,62.5,BDO France
+Oracle,6,61.53846153846154,KOcycle
+Oracle,7,61.53846153846154,Rivalen
+Oracle,8,60.0,ACRE
+Oracle,9,58.8235294117647,BORALEX Inc.
+Oracle,10,58.8235294117647,Crackle Ltd
+ConocoPhillips,1,57.142857142857146,OCELLIS
+ConocoPhillips,2,57.142857142857146,Concorp
+ConocoPhillips,3,54.54545454545455,Corialis
+ConocoPhillips,4,54.54545454545455,NOSOPLAS
+ConocoPhillips,5,54.54545454545455,"Williams-Sonoma, Inc."
+ConocoPhillips,6,54.54545454545455,Consigli
+ConocoPhillips,7,54.54545454545455,Consilio
+ConocoPhillips,8,52.63157894736842,Papercon Philippines Inc.
+ConocoPhillips,9,51.61290322580645,ECONOCOM GROUP SE
+ConocoPhillips,10,51.42857142857143,Contship Italia S.P.A.
+3M,1,100.0,3M
+3M,2,50.0,WM
+3M,3,50.0,FM
+3M,4,40.0,AMS
+3M,5,40.0,BMT
+3M,6,40.0,MCM
+3M,7,40.0,MSN
+3M,8,40.0,P3MO Ltd
+3M,9,40.0,CMK
+3M,10,40.0,IDM
+General Dynamics,1,72.72727272727272,General Mills Inc.
+General Dynamics,2,66.66666666666666,General Motors
+General Dynamics,3,66.66666666666666,Lifescience Dynamics LTD
+General Dynamics,4,66.66666666666666,"Digital Dynamics, Inc"
+General Dynamics,5,62.06896551724138,IDUN Minerals
+General Dynamics,6,61.111111111111114,Mass General Brigham
+General Dynamics,7,60.869565217391305,General Interface Solution (GIS) Holding Limited
+General Dynamics,8,60.869565217391305,Legal & General Capital Investments Limited
+General Dynamics,9,60.869565217391305,Harith General Partners
+General Dynamics,10,60.869565217391305,Legal & General America (Banner Life Assurance Company)
+Eli Lilly,1,56.0,Massilly Holding
+Eli Lilly,2,53.84615384615385,General Mills Inc.
+Eli Lilly,3,53.333333333333336,ELITYS
+Eli Lilly,4,52.94117647058823,Kelani Valley Plantations
+Eli Lilly,5,52.63157894736842,Delipap Oy
+Eli Lilly,6,52.17391304347826,Kizilay İçecek
+Eli Lilly,7,52.17391304347826,Saul Ewing LLP
+Eli Lilly,8,51.851851851851855,Celsius Finland Oy
+Eli Lilly,9,50.0,Agility
+Eli Lilly,10,50.0,ARÇELİK A.Ş.

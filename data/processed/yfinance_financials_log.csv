@@ -1,0 +1,5 @@
+ticker,stage,attempt,error
+WBA,get_info,1,Empty/partial info response (possible throttling).
+WBA,get_info,2,Empty/partial info response (possible throttling).
+WBA,get_info,3,Empty/partial info response (possible throttling).
+WBA,get_info,4,Empty/partial info response (possible throttling).

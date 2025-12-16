@@ -1,0 +1,88 @@
+company,ticker,market_cap,revenue_latest,capex_latest,sector,industry,currency,country,employees
+Walmart,WMT,930431696896.0,680985000000.0,23783000000.0,Consumer Defensive,Discount Stores,USD,United States,2100000.0
+Amazon,AMZN,2418019926016.0,637959000000.0,82999000000.0,Consumer Cyclical,Internet Retail,USD,United States,1578000.0
+ExxonMobil,XOM,506559004672.0,339247000000.0,24306000000.0,Energy,Oil & Gas Integrated,USD,United States,61000.0
+Apple,AAPL,4129783545856.0,416161000000.0,12715000000.0,Technology,Consumer Electronics,USD,United States,166000.0
+UnitedHealth Group,UNH,309651865600.0,400278000000.0,3499000000.0,Healthcare,Healthcare Plans,USD,United States,400000.0
+CVS Health,CVS,100818321408.0,372809000000.0,2781000000.0,Healthcare,Healthcare Plans,USD,United States,219000.0
+Berkshire Hathaway,BRK-B,1077631844352.0,424232000000.0,18976000000.0,Financial Services,Insurance - Diversified,USD,United States,392400.0
+McKesson,MCK,101224013824.0,359051000000.0,859000000.0,Healthcare,Medical Distribution,USD,United States,43000.0
+Cencora,COR,67121729536.0,321332819000.0,667981000.0,Healthcare,Medical Distribution,USD,United States,47000.0
+Alphabet,GOOGL,3746158346240.0,350018000000.0,52535000000.0,Communication Services,Internet Content & Information,USD,United States,190167.0
+Cigna,CI,73379463168.0,244384000000.0,1406000000.0,Healthcare,Healthcare Plans,USD,United States,71295.0
+Costco Wholesale,COST,392633024512.0,275235000000.0,5498000000.0,Consumer Defensive,Discount Stores,USD,United States,341000.0
+Microsoft,MSFT,3556993138688.0,281724000000.0,64551000000.0,Technology,Software - Infrastructure,USD,United States,228000.0
+Cardinal Health,CAH,47086583808.0,222578000000.0,547000000.0,Healthcare,Medical Distribution,USD,United States,53084.0
+Chevron,CVX,302203207680.0,193414000000.0,16448000000.0,Energy,Oil & Gas Integrated,USD,United States,45298.0
+Home Depot,HD,358035685376.0,159514000000.0,3485000000.0,Consumer Cyclical,Home Improvement Retail,USD,United States,470000.0
+Marathon Petroleum,MPC,56477855744.0,138864000000.0,2533000000.0,Energy,Oil & Gas Refining & Marketing,USD,United States,18300.0
+Elevance Health,ELV,80854777856.0,176810000000.0,1256000000.0,Healthcare,Healthcare Plans,USD,United States,104200.0
+Valero Energy,VLO,52282687488.0,129881000000.0,907000000.0,Energy,Oil & Gas Refining & Marketing,USD,United States,9898.0
+Ford Motor,F,54826704896.0,184992000000.0,8684000000.0,Consumer Cyclical,Auto Manufacturers,USD,United States,171000.0
+Verizon Communications,VZ,172409634816.0,134788000000.0,17990000000.0,Communication Services,Telecom Services,USD,United States,100200.0
+General Motors,GM,77013573632.0,187442000000.0,26109000000.0,Consumer Cyclical,Auto Manufacturers,USD,United States,162000.0
+Kroger,KR,40567980032.0,147123000000.0,4017000000.0,Consumer Defensive,Grocery Stores,USD,United States,400000.0
+Centene,CNC,20078510080.0,163071000000.0,644000000.0,Healthcare,Healthcare Plans,USD,United States,60500.0
+JPMorgan Chase,JPM,875851546624.0,169439000000.0,,Financial Services,Banks - Diversified,USD,United States,318153.0
+Walgreens Boots Alliance,WBA,,,,,,,,
+Phillips 66,PSX,57159335936.0,143153000000.0,1859000000.0,Energy,Oil & Gas Refining & Marketing,USD,United States,13200.0
+MetLife,MET,54638542848.0,69939000000.0,,Financial Services,Insurance - Life,USD,United States,45000.0
+Comcast,CMCSA,100538785792.0,123731000000.0,15130000000.0,Communication Services,Telecom Services,USD,United States,182000.0
+AT&T,T,175756476416.0,122336000000.0,20263000000.0,Communication Services,Telecom Services,USD,United States,135670.0
+Dell Technologies,DELL,87112622080.0,95567000000.0,2652000000.0,Technology,Computer Hardware,USD,United States,108000.0
+Target,TGT,44117610496.0,106566000000.0,2891000000.0,Consumer Defensive,Discount Stores,USD,United States,440000.0
+UPS,UPS,85619073024.0,91070000000.0,3909000000.0,Industrials,Integrated Freight & Logistics,USD,United States,490000.0
+Pfizer,PFE,146975555584.0,63627000000.0,2909000000.0,Healthcare,Drug Manufacturers - General,USD,United States,81000.0
+Lowe's,LOW,138717691904.0,83674000000.0,1927000000.0,Consumer Cyclical,Home Improvement Retail,USD,United States,300000.0
+Energy Transfer,ET,56856883200.0,82671000000.0,4164000000.0,Energy,Oil & Gas Midstream,USD,United States,16248.0
+Wells Fargo,WFC,297151201280.0,82296000000.0,,Financial Services,Banks - Diversified,USD,United States,210821.0
+Johnson & Johnson,JNJ,509758668800.0,88821000000.0,6207000000.0,Healthcare,Drug Manufacturers - General,USD,United States,138100.0
+Procter & Gamble,PG,334314930176.0,84284000000.0,3773000000.0,Consumer Defensive,Household & Personal Products,USD,United States,109000.0
+FedEx,FDX,67091574784.0,87926000000.0,4055000000.0,Industrials,Integrated Freight & Logistics,USD,United States,300000.0
+Humana,HUM,32287307776.0,117761000000.0,575000000.0,Healthcare,Healthcare Plans,USD,United States,65680.0
+Sysco,SYY,35598528512.0,81370000000.0,906000000.0,Consumer Defensive,Food Distribution,USD,United States,75000.0
+RTX,RTX,239542321152.0,80738000000.0,3236000000.0,Industrials,Aerospace & Defense,USD,United States,186000.0
+General Electric,GE,317930307584.0,38702000000.0,1032000000.0,Industrials,Aerospace & Defense,USD,United States,53000.0
+HCA Healthcare,HCA,113433026560.0,70603000000.0,4875000000.0,Healthcare,Medical Care Facilities,USD,United States,300000.0
+Tesla,TSLA,1526417981440.0,97690000000.0,11342000000.0,Consumer Cyclical,Auto Manufacturers,USD,United States,125665.0
+Archer Daniels Midland,ADM,28838987776.0,85530000000.0,1563000000.0,Consumer Defensive,Farm Products,USD,United States,42383.0
+Intel,INTC,180353695744.0,53101000000.0,23944000000.0,Technology,Semiconductors,USD,United States,88400.0
+PepsiCo,PEP,206251474944.0,91854000000.0,5318000000.0,Consumer Defensive,Beverages - Non-Alcoholic,USD,United States,319000.0
+Caterpillar,CAT,280098865152.0,64809000000.0,3215000000.0,Industrials,Farm & Heavy Construction Machinery,USD,United States,112900.0
+Coca-Cola,KO,303494594560.0,47061000000.0,2064000000.0,Consumer Defensive,Beverages - Non-Alcoholic,USD,United States,69700.0
+Lockheed Martin,LMT,112121593856.0,71043000000.0,1685000000.0,Industrials,Aerospace & Defense,USD,United States,121000.0
+Goldman Sachs,GS,268804227072.0,53512000000.0,2091000000.0,Financial Services,Capital Markets,USD,United States,48300.0
+Merck,MRK,250527678464.0,64168000000.0,3372000000.0,Healthcare,Drug Manufacturers - General,USD,United States,73000.0
+AbbVie,ABBV,394692329472.0,56334000000.0,974000000.0,Healthcare,Drug Manufacturers - General,USD,United States,55000.0
+Morgan Stanley,MS,284802252800.0,57621000000.0,3462000000.0,Financial Services,Capital Markets,USD,United States,82000.0
+Best Buy,BBY,15434038272.0,41528000000.0,706000000.0,Consumer Cyclical,Specialty Retail,USD,United States,85000.0
+Charter Communications,CHTR,28219699200.0,55085000000.0,11269000000.0,Communication Services,Telecom Services,USD,United States,94500.0
+Deere & Company,DE,131055689728.0,,4802000000.0,Industrials,Farm & Heavy Construction Machinery,USD,United States,
+Cisco Systems,CSCO,307395166208.0,56654000000.0,905000000.0,Technology,Communication Equipment,USD,United States,86200.0
+American Express,AXP,266216701952.0,65949000000.0,1911000000.0,Financial Services,Credit Services,USD,United States,75100.0
+TJX Companies,TJX,173774258176.0,56360000000.0,1918000000.0,Consumer Cyclical,Apparel Retail,USD,United States,364000.0
+Nike,NKE,99734249472.0,46309000000.0,430000000.0,Consumer Cyclical,Footwear & Accessories,USD,United States,77800.0
+Delta Air Lines,DAL,45583327232.0,61643000000.0,5140000000.0,Industrials,Airlines,USD,United States,103000.0
+American Airlines Group,AAL,9874893824.0,54211000000.0,2683000000.0,Industrials,Airlines,USD,United States,136900.0
+Aflac,AFL,58858205184.0,19128000000.0,,Financial Services,Insurance - Life,USD,United States,12694.0
+Exelon,EXC,44005146624.0,23028000000.0,7097000000.0,Utilities,Utilities - Regulated Electric,USD,United States,20014.0
+Allstate,ALL,54593032192.0,63515000000.0,210000000.0,Financial Services,Insurance - Property & Casualty,USD,United States,55000.0
+Northrop Grumman,NOC,81579933696.0,41033000000.0,1767000000.0,Industrials,Aerospace & Defense,USD,United States,97000.0
+Progressive,PGR,137716039680.0,75343000000.0,285000000.0,Financial Services,Insurance - Property & Casualty,USD,United States,66308.0
+Travelers Companies,TRV,64232935424.0,46428000000.0,,Financial Services,Insurance - Property & Casualty,USD,United States,34000.0
+United Airlines Holdings,UAL,34588164096.0,57063000000.0,5615000000.0,Industrials,Airlines,USD,United States,111900.0
+Thermo Fisher Scientific,TMO,215010213888.0,42879000000.0,1400000000.0,Healthcare,Diagnostics & Research,USD,United States,125000.0
+Oracle,ORCL,545808515072.0,57399000000.0,21215000000.0,Technology,Software - Infrastructure,USD,United States,162000.0
+Honeywell,HON,130501607424.0,38498000000.0,1164000000.0,Industrials,Conglomerates,USD,United States,102000.0
+Bristol Myers Squibb,BMY,106693820416.0,48300000000.0,1248000000.0,Healthcare,Drug Manufacturers - General,USD,United States,34100.0
+ConocoPhillips,COP,119323951104.0,54745000000.0,12118000000.0,Energy,Oil & Gas E&P,USD,United States,11400.0
+3M,MMM,89961152512.0,24575000000.0,1181000000.0,Industrials,Conglomerates,USD,United States,61500.0
+General Dynamics,GD,91162943488.0,47716000000.0,916000000.0,Industrials,Aerospace & Defense,USD,United States,117000.0
+Mondelez International,MDLZ,69924814848.0,36441000000.0,1387000000.0,Consumer Defensive,Confectioners,USD,United States,90000.0
+Qualcomm,QCOM,192374915072.0,44284000000.0,1192000000.0,Technology,Semiconductors,USD,United States,52000.0
+PayPal,PYPL,58908635136.0,31797000000.0,683000000.0,Financial Services,Credit Services,USD,United States,24400.0
+Eli Lilly,LLY,921118310400.0,45042700000.0,8403600000.0,Healthcare,Drug Manufacturers - General,USD,United States,47000.0
+Marriott International,MAR,81089880064.0,25100000000.0,750000000.0,Consumer Cyclical,Lodging,USD,United States,418000.0
+Starbucks,SBUX,97051484160.0,37184400000.0,2305500000.0,Consumer Cyclical,Restaurants,USD,United States,381000.0
+Colgate Palmolive,CL,63316013056.0,20101000000.0,561000000.0,Consumer Defensive,Household & Personal Products,USD,United States,34000.0
+Kraft Heinz,KHC,28940380160.0,25846000000.0,1164000000.0,Consumer Defensive,Packaged Foods,USD,United States,36000.0

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Climate KPI Dashboard</title>
+  <link rel="stylesheet" href="./styles.css?v=20"/>
+</head>
+
+<body>
+<div class="bgGlow"></div>
+
+<main class="page">
+  <!-- HEADER -->
+  <header class="topBar">
+    <div class="crumbs">Dashboards <span class="sep">›</span> Climate KPI Dashboard</div>
+
+    <div class="metaPills">
+      <div class="pill"><span id="modePill">—</span></div>
+      <div class="pill">Rows: <span id="rows">—</span></div>
+      <div class="pill">AUC: <span id="auc">—</span></div>
+      <div class="pill">Updated: <span id="lastRefresh">—</span></div>
+    </div>
+  </header>
+
+  <!-- HERO TITLE (centered, like earlier version) -->
+  <section class="heroTitle">
+    <h1>Which companies are likely next SBTi adopters?</h1>
+    <p class="sub">
+      ML ranks <b>current non-adopters</b> by similarity to <b>existing adopters</b> using size + finance signals.
+      <span class="hint">
+          Probabilities are <b>relative ranking scores</b> (not “% chance next year”).
+        </span>
+    </p>
+  </section>
+
+  <!-- CONTROLS (centered container) -->
+  <section class="panel controls">
+    <div class="controlGrid">
+      <div class="field">
+        <label>Sector</label>
+        <select id="sectorSelect"></select>
+      </div>
+
+      <div class="field">
+        <label>Industry</label>
+        <select id="industrySelect"></select>
+      </div>
+
+      <div class="field">
+        <label>SBTi</label>
+        <select id="sbtiSelect">
+          <option value="all">All</option>
+          <option value="1">Has SBTi target</option>
+          <option value="0">No SBTi target</option>
+        </select>
+      </div>
+
+      <div class="field wide">
+        <label>Expected adopters cutoff (RF probability)</label>
+        <div class="sliderRow">
+          <input id="threshold" type="range" min="0.05" max="0.90" step="0.01" value="0.30"/>
+          <div class="sliderBadge"><span id="thresholdVal">0.30</span></div>
+        </div>
+        <div class="miniHelp">Lower cutoff = more “expected adopters”. Use this as a <b>ranking threshold</b>.</div>
+      </div>
+
+      <div class="field btnCell">
+        <button id="resetBtn" class="btn">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPI STRIP (centered) -->
+  <section class="kpiStrip">
+    <div class="kpiCard">
+      <div class="kLabel">Companies (filtered)</div>
+      <div class="kValue" id="kTotal">—</div>
+    </div>
+    <div class="kpiCard">
+      <div class="kLabel">SBTi adopters (filtered)</div>
+      <div class="kValue" id="kYes">—</div>
+    </div>
+    <div class="kpiCard">
+      <div class="kLabel">Adoption rate (filtered)</div>
+      <div class="kValue" id="kRate">—</div>
+    </div>
+    <div class="kpiCard">
+      <div class="kLabel">Expected adopters</div>
+      <div class="kValue" id="kExpected">—</div>
+    </div>
+  </section>
+
+  <!-- MAIN ML OUTPUT -->
+  <section class="panel">
+    <div class="panelHead">
+      <div>
+        <h2>Likely next adopters (ranked)</h2>
+        <p class="panelSub">
+          Top non-adopters sorted by the model’s predicted adoption score.
+          Hover charts below to see how “expected adopters” compare structurally.
+        </p>
+      </div>
+    </div>
+
+    <div class="tableWrap">
+      <table id="nextTable">
+        <thead>
+        <tr>
+          <th>#</th>
+          <th>Company</th>
+          <th>Ticker</th>
+          <th>Sector</th>
+          <th>RF score</th>
+          <th>Revenue</th>
+          <th>Market cap</th>
+          <th>CapEx intensity</th>
+        </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- EXPLANATION + CHARTS -->
+  <section class="panel">
+    <div class="panelHead">
+      <div>
+        <h2>Why the model expects these companies to adopt</h2>
+        <p class="panelSub">
+          These profiles compare <b>Adopters</b>, <b>Expected (no SBTi)</b>, and <b>Non-adopters</b>.
+          If “Expected” looks closer to “Adopters” than “Non-adopters”, the ML ranking is behaving sensibly.
+        </p>
+      </div>
+    </div>
+
+    <div class="threeUp">
+      <div class="miniPanel">
+        <div class="miniTitle">Revenue profile</div>
+        <div class="miniDesc">How company scale differs across the 3 groups (log scale).</div>
+        <svg id="featRevenue"></svg>
+      </div>
+
+      <div class="miniPanel">
+        <div class="miniTitle">Market cap profile</div>
+        <div class="miniDesc">Capital-market exposure across the 3 groups (log scale).</div>
+        <svg id="featMcap"></svg>
+      </div>
+
+      <div class="miniPanel">
+        <div class="miniTitle">CapEx intensity profile</div>
+        <div class="miniDesc">Investment intensity (CapEx / Revenue) across the 3 groups.</div>
+        <svg id="featCapexInt"></svg>
+      </div>
+    </div>
+
+    <div class="panelDivider"></div>
+
+    <div class="twoUp">
+      <div class="miniPanel">
+        <div class="miniTitle">Probability distribution</div>
+        <div class="miniDesc">How model scores separate adopters vs non-adopters.</div>
+        <svg id="probHist"></svg>
+      </div>
+
+      <div class="miniPanel">
+        <div class="miniTitle">Expectation gap by sector</div>
+        <div class="miniDesc">Expected adoption (given cutoff) minus actual adoption rate.</div>
+        <svg id="sectorGap"></svg>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span id="sourceLine">—</span>
+  </footer>
+</main>
+
+<!-- libs -->
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="./app.js?v=20"></script>
+</body>
+</html>
