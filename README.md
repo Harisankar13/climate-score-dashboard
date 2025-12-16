@@ -84,26 +84,25 @@ Sector-level comparison between:
 
 ## Project structure
 
-Climate-Score-Dashboard/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│       ├── final_dataset.csv
-│       └── final_dataset_synth.csv
-│
-├── scripts/
-│   └── build_dashboard_json.py
-│
-├── web_kpi/
-│   ├── index.html
-│   ├── app.js
-│   ├── vendor/
-│   │   └── d3.min.js
-│   └── web_shared/
-│       └── dashboard_data.json
-│
-├── docker-compose.yml
-├── Dockerfile
-├── requirements.txt
-└── README.md
+### data/
+- `raw/` — original input files (downloaded datasets)
+- `processed/` — cleaned datasets used by the dashboard  
+  - `final_dataset.csv` (real)
+  - `final_dataset_synth.csv` (demo)
+
+### scripts/
+- `build_dashboard_json.py` — trains the model and generates `dashboard_data.json`
+
+### web_kpi/
+- `index.html` — dashboard UI layout
+- `app.js` — D3 visualisation logic
+- `vendor/` — third-party libraries  
+  - `d3.min.js`
+- `web_shared/` — generated outputs consumed by the UI  
+  - `dashboard_data.json`
+
+### project root
+- `docker-compose.yml` — Docker Compose setup
+- `Dockerfile` — Docker image build instructions
+- `requirements.txt` — Python dependencies
+- `README.md` — documentation
